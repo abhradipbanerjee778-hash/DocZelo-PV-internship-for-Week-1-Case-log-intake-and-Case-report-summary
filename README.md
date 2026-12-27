@@ -1,0 +1,2 @@
+# DocZelo-PV-internship-for-Week-1-Case-log-intake-and-Case-report-summary
+To practice pharmacovigilance intake by reviewing eight fictional patient/reporter scenarios, assessing the four minimum ICSR validity criteria, classifying each report as valid or invalid, assigning serious or non-serious status using standard seriousness  outcomes, documenting missing information, and preparing targeted follow-up questions
